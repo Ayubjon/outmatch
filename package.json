@@ -1,0 +1,44 @@
+{
+  "name": "outmatch",
+  "version": "1.0.0",
+  "description": "Zero-dependency structured-output diff & scoring for LLM evals: compare model JSON against expected with numeric tolerance, set/ordered arrays, and a 0-1 similarity score for CI gating.",
+  "type": "module",
+  "bin": {
+    "outmatch": "bin/outmatch.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "eval",
+    "evaluation",
+    "json-diff",
+    "structured-output",
+    "function-calling",
+    "json-schema",
+    "regression-testing",
+    "ci",
+    "openai",
+    "anthropic"
+  ],
+  "license": "MIT",
+  "author": "Ayubjon",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ayubjon/outmatch.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
