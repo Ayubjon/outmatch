@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2128"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="430" rx="12" fill="url(#bg)"/>
+  <!-- title bar -->
+  <rect width="760" height="38" rx="12" fill="#22272e"/>
+  <rect y="20" width="760" height="18" fill="#22272e"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="19" r="6" fill="#27c93f"/>
+  <text x="380" y="24" fill="#768390" font-size="13" text-anchor="middle">outmatch — LLM structured-output eval</text>
+
+  <text font-size="14" xml:space="preserve">
+    <tspan x="22" y="74" fill="#768390">$ </tspan><tspan fill="#adbac7">outmatch expected.json model_out.json </tspan><tspan fill="#6cb6ff">--tolerance</tspan><tspan fill="#adbac7"> 0.01 </tspan><tspan fill="#6cb6ff">--arrays</tspan><tspan fill="#adbac7"> set</tspan>
+    <tspan x="22" y="104" fill="#f47067">✗ mismatch</tspan><tspan fill="#adbac7">  score 80.0%  (4/5 leaves)</tspan>
+    <tspan x="40" y="130" fill="#6cb6ff">~ $.age</tspan><tspan fill="#636e7b">   value_mismatch</tspan><tspan fill="#adbac7">   expected </tspan><tspan fill="#6bc46d">36</tspan><tspan fill="#adbac7">   actual </tspan><tspan fill="#f47067">37</tspan>
+
+    <tspan x="22" y="174" fill="#768390">$ </tspan><tspan fill="#adbac7">outmatch cases.jsonl runs.jsonl </tspan><tspan fill="#6cb6ff">--batch</tspan><tspan fill="#adbac7"> </tspan><tspan fill="#6cb6ff">--min-score</tspan><tspan fill="#adbac7"> 0.9 </tspan><tspan fill="#6cb6ff">--rows</tspan>
+    <tspan x="22" y="200" fill="#6bc46d">✓</tspan><tspan fill="#adbac7"> #0  score 100.0%</tspan>
+    <tspan x="22" y="222" fill="#6bc46d">✓</tspan><tspan fill="#adbac7"> #1  score 96.0%</tspan>
+    <tspan x="22" y="244" fill="#f47067">✗</tspan><tspan fill="#adbac7"> #2  score 62.5%</tspan>
+    <tspan x="22" y="266" fill="#6bc46d">✓</tspan><tspan fill="#adbac7"> #3  score 100.0%</tspan>
+    <tspan x="22" y="290" fill="#daaa3f">3/4 passed  (75.0% pass rate, mean score 89.6%)</tspan>
+
+    <tspan x="22" y="334" fill="#768390">$ </tspan><tspan fill="#adbac7">echo "exit $?"   </tspan><tspan fill="#636e7b"># non-zero on failure — drop straight into CI</tspan>
+    <tspan x="22" y="358" fill="#adbac7">exit 1</tspan>
+  </text>
+
+  <rect x="22" y="386" width="716" height="28" rx="6" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-opacity="0.35"/>
+  <text x="380" y="404" fill="#6cb6ff" font-size="13" text-anchor="middle">Tolerant JSON diff + 0–1 similarity score for grading LLM output in CI · zero dependencies</text>
+</svg>

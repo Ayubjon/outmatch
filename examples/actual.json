@@ -1,0 +1,9 @@
+{
+  "intent": "book_flight",
+  "from": "SFO",
+  "to": "JFK",
+  "passengers": 2,
+  "confidence": 0.952,
+  "tags": ["economy", "one-way"],
+  "_latency_ms": 812
+}

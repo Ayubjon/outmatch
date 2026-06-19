@@ -1,0 +1,8 @@
+{
+  "intent": "book_flight",
+  "from": "SFO",
+  "to": "JFK",
+  "passengers": 2,
+  "confidence": 0.95,
+  "tags": ["one-way", "economy"]
+}
